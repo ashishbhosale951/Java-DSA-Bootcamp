@@ -24,6 +24,6 @@ public class Max {
                 maxVal = arr[i];
             }
         }
-         maxVal;
+         return maxVal;
     }
 }
