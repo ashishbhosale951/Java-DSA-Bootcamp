@@ -13,7 +13,7 @@ public class SearchInStrings {
     static boolean search(String str, char target) {
 
         if (str.length() == 0) {
-             false;
+            return false;
         }
 
         for (char ch : str.toCharArray()) {
