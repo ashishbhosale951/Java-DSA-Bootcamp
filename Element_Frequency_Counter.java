@@ -6,7 +6,7 @@ import java.util.Map;
 
 public class ElementFrequency {
 
-    public static void main([] args) {
+    public static void main(String[] args) {
 
         int[] arr = {1, 2, 3, 2, 4, 1, 2, 5};
 
