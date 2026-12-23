@@ -1,6 +1,6 @@
 public class LargestNumber {
     public static void main(String[] args) {
-        int arr = {10, 25, 15, 40, 30};
+        int [] arr = {10, 25, 15, 40, 30};
 
         int max = arr[0];
 
